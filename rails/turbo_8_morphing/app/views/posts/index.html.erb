@@ -1,0 +1,9 @@
+<% content_for :title, "Posts" %>
+
+<h1>Posts</h1>
+
+<%= link_to "New post", new_post_path, data: { turbo_frame: "_top" } %>
+
+<div id="posts">
+  <%= render @posts %>
+</div>

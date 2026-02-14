@@ -1,0 +1,44 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Ruby / Rails
+*.gem
+*.rbc
+/.config
+/InstalledFiles
+/pkg/
+/spec/reports/
+/spec/examples.txt
+/test/tmp/
+/test/version_tmp/
+/tmp/
+
+# Rails specific (per-app)
+**/log/*
+**/tmp/*
+**/storage/*
+**/db/*.sqlite3
+**/db/*.sqlite3-*
+**/public/assets
+**/public/packs
+**/public/packs-test
+**/node_modules
+**/yarn-error.log
+**/yarn-debug.log*
+**/.pnp.*
+
+# Environment
+**/.env
+**/.env.*
+!**/.env.example
+
+# Bundler
+**/vendor/bundle
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~

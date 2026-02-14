@@ -1,0 +1,9 @@
+<% content_for :title, "Editing #{@post.title}" %>
+
+<%= turbo_frame_tag dom_id(@post) do %>
+  <h2>Editing post</h2>
+  <%= render "form", post: @post %>
+  <div>
+    <%= link_to "Cancel", @post %>
+  </div>
+<% end %>

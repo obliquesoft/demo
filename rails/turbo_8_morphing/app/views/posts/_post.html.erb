@@ -1,0 +1,10 @@
+<%= turbo_frame_tag dom_id(post) do %>
+  <article class="post">
+    <h2><%= link_to post.title, post %></h2>
+    <p><%= truncate(post.body, length: 200) %></p>
+    <nav>
+      <%= link_to "Edit", edit_post_path(post) %>
+      <%= button_to "Delete", post, method: :delete %>
+    </nav>
+  </article>
+<% end %>
